@@ -1,0 +1,23 @@
+[package]
+name = "skyworks-hybrid"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+authors = ["The gbakit Authors"]
+description = "Clean-room no_std parser, sequence decoder, software synthesizers, WAV16 exporter, and SF2 2.04 builder for the Destination / Skyworks 10.5 kHz Hybrid PSG+PCM GBA audio engine"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/skyworks-hybrid-rs"
+keywords = ["gba", "audio", "synthesizer", "soundfont", "no-std"]
+categories = ["multimedia::audio", "emulators", "no-std"]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dependencies]
+
+[[bench]]
+name = "bench_audio"
+harness = false
